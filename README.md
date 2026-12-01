@@ -10,4 +10,6 @@ One line, a horoscope for a programmer, under 160 characters.
 python3 main.py
 ```
 
+Run it: python3 main.py
+
 The program writes the line to `/output/entry.txt`.
